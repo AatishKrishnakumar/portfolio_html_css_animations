@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Slab", serif;
+}
+
+h1{
+    font-family: "Montserrat", sans-serif;
+}
+
+.logo{
+    width: 200px;
+}
+header{
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* child selector
+    > use cheyyam 
+    allengil space randum work akkum */
+nav>ul{ 
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    /* list style is used to remove the bullet points */
+}
+
+/* descendant selector */
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+#home{
+    margin-left: 100px;
+    margin-top: 190px;
+    position: relative;
+    height: 70vh;
+}
+
+.homeContents>h1{
+    font-size: 45px;
+}
+.secondname{
+    color: rgb(255, 191, 0);
+    
+}
+
+.homeContents>p{
+    /* if one value is given like 200px then it is effected in all the sides */
+    margin: 20px 0px;
+}
+
+.homeContents>a{
+    text-decoration: none;
+    background-color:black ;
+    color: white;
+    padding: 10px;
+    border-radius: 90px;
+}
+
+.homeImages{
+    position: absolute;
+    width: 40%;
+    height: 100%;
+    position: absolute;
+    right: 40px;
+    bottom: 80px;
+}
+
+.homeImages>img{
+    position: absolute;
+    height: 100%;
+    left: 0;
+    right: 0;
+    transition: left 2s, bottom 4s;
+}
+
+.homeImages:hover #shape{
+    bottom: 50px;
+}
+
+.homeImages:hover #girl{
+    left: 50px;
+}
+
+.homeContents{
+    padding-top: 1px;
+}
+
+#about{
+    margin-left: 100px;
+}
+
+.mainhead{
+    text-align: center;
+}
+
+.subhead{
+    text-align: center;
+    color: rgb(190, 127, 11);
+}
+
+.aboutContainer{
+    display: flex;
+    gap: 200px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.aboutImage>img{
+    width: 500px;
+}
+
+.aboutContents{
+    margin-right: 100px;
+}
+
+.aboutContents>p{
+    text-align: justify;
+    font-weight: bold;
+    line-height: 20px;
+}
+
+.aboutContents>ul{
+    list-style: none;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#skills{
+    margin-left: 100px;
+    margin-top: 100px;
+}
+
+.chartContainer{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.baseChart{
+    background-color: black;
+    height: 7px;
+    width: 100%;
+    position: absolute;
+    top: 25px;
+}
+ .htmlChart{
+    background-color: orange;
+    height: 7px;
+    width: 87%;
+    position: absolute;
+    top: 25px;
+ }
+ .cssChart{
+    background-color: orange;
+    height: 7px;
+    width: 79%;
+    position: absolute;
+    top: 25px;
+ }
+ .jsChart{
+    background-color: orange;
+    height: 7px;
+    width: 86%;
+    position: absolute;
+    top: 25px;
+ }
+ .reactChart{
+    background-color: orange;
+    height: 7px;
+    width: 80%;
+    position: absolute;
+    top: 25px;
+ }
+ .skillsContainer{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 200px;
+    align-items: center;
+ }
+ #iconParent{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 40px 0px;
+ }
+.iconContainer a{
+    color: black;
+    font-size: 40px;
+}
+
+.iconContainer{
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.iconContainer:hover{
+    background-color: rgb(209, 209, 49);
+}
+
+.iconContainer:hover{
+    animation: myAnimation 10s;
+}
+
+@keyframes myAnimation{
+    0%{
+        transform:rotate(30deg);
+    }
+    25%{
+        transform: rotate(-30deg);
+    }
+    50%{
+        transform: rotate(30deg);
+    }
+    75%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+}
+
+footer>p{
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+footer>div{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background-color: white;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: rgb(222, 222, 179);
+}
